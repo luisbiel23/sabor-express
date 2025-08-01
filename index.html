@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sabor Express - Lanchonete</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div id="loading-overlay" class="loading-overlay">
+        <div class="spinner"></div>
+    </div>
+    <header>
+        <div class="container">
+            <div class="logo">
+                <h1>Sabor Express</h1>
+            </div>
+            <div class="menu-toggle" id="menu-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <div class="cart-icon">
+                <a href="#" id="cart-button">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span id="cart-count">0</span>
+                </a>
+            </div>
+            <nav id="mobile-nav">
+                <ul>
+                    <li><a href="#">Início</a></li>
+                    <li><a href="#cardapio">Cardápio</a></li>
+                    <li><a href="#sobre">Sobre Nós</a></li>
+                    <li><a href="#contato">Contato</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h2>Saboreie o melhor da culinária</h2>
+                <p>Salgados fresquinhos e bebidas refrescantes para qualquer hora do dia</p>
+                <a href="#cardapio" class="btn">Ver Cardápio</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="cardapio" class="menu-section">
+        <div class="container">
+            <h2 class="section-title">Nosso Cardápio</h2>
+            
+            <div class="menu-filter">
+                <button class="filter-btn active" data-filter="todos">Todos</button>
+                <button class="filter-btn" data-filter="salgados">Salgados</button>
+                <button class="filter-btn" data-filter="bebidas">Bebidas</button>
+                <button class="filter-btn" data-filter="doces">Doces</button>
+            </div>
+            
+            <div class="menu-items">
+                <!-- Salgados -->
+                <div class="menu-item" data-category="salgados">
+                    <img src="images/coxinha.svg" alt="Coxinha" class="menu-img">
+                    <div class="menu-info">
+                        <h3>Coxinha de Frango</h3>
+                        <p>Deliciosa coxinha recheada com frango desfiado e temperos especiais</p>
+                        <div class="menu-price-cart">
+                            <span class="price">R$ 5,50</span>
+                            <button class="add-to-cart" data-id="1" data-name="Coxinha de Frango" data-price="5.50">Adicionar</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="menu-item" data-category="salgados">
+                    <img src="images/pastel.svg" alt="Pastel" class="menu-img">
+                    <div class="menu-info">
+                        <h3>Pastel de Carne</h3>
+                        <p>Pastel crocante com recheio de carne moída temperada</p>
+                        <div class="menu-price-cart">
+                            <span class="price">R$ 6,00</span>
+                            <button class="add-to-cart" data-id="2" data-name="Pastel de Carne" data-price="6.00">Adicionar</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="menu-item" data-category="salgados">
+                    <img src="images/esfiha.svg" alt="Esfiha" class="menu-img">
+                    <div class="menu-info">
+                        <h3>Esfiha de Queijo</h3>
+                        <p>Esfiha aberta com queijo derretido e orégano</p>
+                        <div class="menu-price-cart">
+                            <span class="price">R$ 4,50</span>
+                            <button class="add-to-cart" data-id="3" data-name="Esfiha de Queijo" data-price="4.50">Adicionar</button>
+                        </div>
+                    </div>
+                </div>
+                
+      
+                <div class="menu-item" data-category="bebidas">
+                    <img src="images/refrigerante.svg" alt="Refrigerante" class="menu-img">
+                    <div class="menu-info">
+                        <h3>Refrigerante Lata</h3>
+                        <p>Refrigerante gelado em lata (350ml)</p>
+                        <div class="menu-price-cart">
+                            <span class="price">R$ 5,00</span>
+                            <button class="add-to-cart" data-id="4" data-name="Refrigerante Lata" data-price="5.00">Adicionar</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="menu-item" data-category="bebidas">
+                    <img src="images/suco.svg" alt="Suco Natural" class="menu-img">
+                    <div class="menu-info">
+                        <h3>Suco Natural</h3>
+                        <p>Suco de frutas frescas (300ml)</p>
+                        <div class="menu-price-cart">
+                            <span class="price">R$ 7,00</span>
+                            <button class="add-to-cart" data-id="5" data-name="Suco Natural" data-price="7.00">Adicionar</button>
+                        </div>
+                    </div>
+                </div>
+                
+        
+                <div class="menu-item" data-category="doces">
+                    <img src="images/pudim.svg" alt="Pudim" class="menu-img">
+                    <div class="menu-info">
+                        <h3>Pudim de Leite</h3>
+                        <p>Pudim cremoso com calda de caramelo</p>
+                        <div class="menu-price-cart">
+                            <span class="price">R$ 8,00</span>
+                            <button class="add-to-cart" data-id="6" data-name="Pudim de Leite" data-price="8.00">Adicionar</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="sobre" class="about-section">
+        <div class="container">
+            <h2 class="section-title">Sobre Nós</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>A Sabor Express nasceu da paixão por oferecer lanches de qualidade com sabor caseiro. Desde 2015, estamos comprometidos em servir os melhores salgados e bebidas da região.</p>
+                    <p>Nossos produtos são preparados diariamente com ingredientes frescos e selecionados, garantindo sabor e qualidade em cada mordida.</p>
+                    <p>Venha nos conhecer e experimente o melhor da nossa culinária!</p>
+                </div>
+                <div class="about-image">
+                    <img src="images/lanchonete.svg" alt="Nossa Lanchonete">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contato" class="contact-section">
+        <div class="container">
+            <h2 class="section-title">Contato</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <p>Rua das Delícias, 123 - Centro</p>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <p>(11) 99999-8888</p>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <p>contato@saborexpress.com.br</p>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-clock"></i>
+                        <p>Segunda a Sábado: 10h às 22h<br>Domingo: 11h às 20h</p>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <form id="contact-form">
+                        <div class="form-group">
+                            <input type="text" id="name" name="name" placeholder="Seu nome" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" name="email" placeholder="Seu e-mail" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" name="message" placeholder="Sua mensagem" required></textarea>
+                        </div>
+                        <button type="submit" class="btn">Enviar Mensagem</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <div id="cart-modal" class="cart-modal">
+        <div class="cart-content">
+            <div class="cart-header">
+                <h3>Seu Carrinho</h3>
+                <span class="close-cart">&times;</span>
+            </div>
+            <div id="cart-items" class="cart-items">
+             
+            </div>
+            <div class="cart-footer">
+                <div class="cart-total">
+                    <p>Total: <span id="cart-total-price">R$ 0,00</span></p>
+                </div>
+                <button id="checkout-btn" class="btn">Finalizar Pedido</button>
+                <button id="clear-cart-btn" class="btn btn-secondary">Limpar Carrinho</button>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2023 Sabor Express. Todos os direitos reservados.</p>
+            <div class="social-media">
+                <a href="#"><i class="fab fa-facebook"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-whatsapp"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <a href="#" id="back-to-top" class="back-to-top" title="Voltar ao topo">
+        <i class="fas fa-arrow-up"></i>
+    </a>
+    
+    <script src="js/script.js"></script>
+</body>
+</html>

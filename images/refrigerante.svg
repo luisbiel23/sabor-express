@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="400" viewBox="0 0 400 400">
+  <defs>
+    <linearGradient id="canGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#e63946" />
+      <stop offset="100%" style="stop-color:#c1121f" />
+    </linearGradient>
+    <linearGradient id="topGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#d0d0d0" />
+      <stop offset="100%" style="stop-color:#a0a0a0" />
+    </linearGradient>
+    <linearGradient id="highlightGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#ffffff" stop-opacity="0.7" />
+      <stop offset="100%" style="stop-color:#ffffff" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="condensationGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#ffffff" stop-opacity="0.9" />
+      <stop offset="100%" style="stop-color:#ffffff" stop-opacity="0.3" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="400" height="400" fill="#ffffff" />
+  
+  <!-- Table Surface -->
+  <rect x="50" y="300" width="300" height="50" fill="#f5f5f5" />
+  
+  <!-- Can Shadow -->
+  <ellipse cx="200" cy="300" rx="50" ry="10" fill="#000000" opacity="0.2" />
+  
+  <!-- Can Body -->
+  <path d="M150,120 L150,280 C150,290 170,300 200,300 C230,300 250,290 250,280 L250,120 C250,110 230,100 200,100 C170,100 150,110 150,120 Z" fill="url(#canGradient)" />
+  
+  <!-- Can Top -->
+  <ellipse cx="200" cy="120" rx="50" ry="20" fill="url(#topGradient)" />
+  
+  <!-- Can Top Inner -->
+  <ellipse cx="200" cy="120" rx="40" ry="15" fill="#909090" />
+  
+  <!-- Can Top Opening -->
+  <g>
+    <ellipse cx="200" cy="120" rx="30" ry="10" fill="#808080" />
+    <ellipse cx="200" cy="120" rx="25" ry="8" fill="#707070" />
+    <path d="M185,115 L215,115 C215,115 210,125 200,125 C190,125 185,115 185,115 Z" fill="#606060" />
+  </g>
+  
+  <!-- Pull Tab -->
+  <path d="M220,110 L230,105 C230,105 232,107 230,110 C228,113 225,112 225,110 C225,108 227,107 230,110 L225,115" fill="none" stroke="#a0a0a0" stroke-width="2" />
+  
+  <!-- Can Label -->
+  <g>
+    <rect x="160" y="140" width="80" height="100" rx="5" fill="#ffffff" />
+    
+    <!-- Label Text (Simplified) -->
+    <text x="200" y="180" font-family="Arial" font-size="16" font-weight="bold" text-anchor="middle" fill="#e63946">COLA</text>
+    <text x="200" y="200" font-family="Arial" font-size="10" text-anchor="middle" fill="#333333">Refrigerante</text>
+    <text x="200" y="220" font-family="Arial" font-size="8" text-anchor="middle" fill="#333333">350ml</text>
+    
+    <!-- Decorative Lines -->
+    <path d="M170,160 L230,160" stroke="#e63946" stroke-width="2" />
+    <path d="M170,230 L230,230" stroke="#e63946" stroke-width="2" />
+  </g>
+  
+  <!-- Can Highlight/Reflection -->
+  <path d="M160,130 C160,130 170,150 170,200 C170,250 160,270 160,270" stroke="url(#highlightGradient)" stroke-width="15" fill="none" />
+  
+  <!-- Condensation Drops -->
+  <g fill="url(#condensationGradient)">
+    <circle cx="170" cy="150" r="2" />
+    <circle cx="165" cy="170" r="3" />
+    <circle cx="175" cy="190" r="1.5" />
+    <circle cx="160" cy="210" r="2.5" />
+    <circle cx="170" cy="230" r="2" />
+    <circle cx="165" cy="250" r="3" />
+    
+    <circle cx="230" cy="160" r="2" />
+    <circle cx="235" cy="180" r="1.5" />
+    <circle cx="225" cy="200" r="3" />
+    <circle cx="235" cy="220" r="2" />
+    <circle cx="230" cy="240" r="2.5" />
+    
+    <path d="M165,175 L160,180" stroke="url(#condensationGradient)" stroke-width="1" />
+    <path d="M235,185 L240,190" stroke="url(#condensationGradient)" stroke-width="1" />
+    <path d="M160,215 L155,220" stroke="url(#condensationGradient)" stroke-width="1" />
+    <path d="M235,225 L240,230" stroke="url(#condensationGradient)" stroke-width="1" />
+  </g>
+  
+  <!-- Ice Cubes (Background Suggestion) -->
+  <g opacity="0.1">
+    <rect x="120" y="200" width="30" height="30" rx="5" transform="rotate(15, 120, 200)" fill="#a0d6ff" />
+    <rect x="250" y="220" width="25" height="25" rx="5" transform="rotate(-10, 250, 220)" fill="#a0d6ff" />
+  </g>
+</svg>

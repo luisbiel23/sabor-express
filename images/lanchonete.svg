@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="100%" height="100%">
+  <!-- Céu -->
+  <rect x="0" y="0" width="800" height="350" fill="#87CEEB"/>
+  
+  <!-- Chão -->
+  <rect x="0" y="350" width="800" height="250" fill="#8B4513"/>
+  
+  <!-- Calçada -->
+  <rect x="0" y="350" width="800" height="50" fill="#D3D3D3"/>
+  <path d="M0,350 L800,350" stroke="#A9A9A9" stroke-width="2"/>
+  
+  <!-- Prédio principal -->
+  <rect x="200" y="150" width="400" height="200" fill="#F5F5DC"/>
+  
+  <!-- Telhado -->
+  <polygon points="180,150 620,150 550,100 250,100" fill="#8B0000"/>
+  
+  <!-- Porta -->
+  <rect x="350" y="250" width="100" height="150" fill="#8B4513"/>
+  <circle cx="435" cy="325" r="5" fill="#FFD700"/>
+  
+  <!-- Janelas -->
+  <rect x="250" y="200" width="60" height="60" fill="#ADD8E6"/>
+  <rect x="490" y="200" width="60" height="60" fill="#ADD8E6"/>
+  <path d="M250,230 L310,230" stroke="#FFFFFF" stroke-width="2"/>
+  <path d="M280,200 L280,260" stroke="#FFFFFF" stroke-width="2"/>
+  <path d="M490,230 L550,230" stroke="#FFFFFF" stroke-width="2"/>
+  <path d="M520,200 L520,260" stroke="#FFFFFF" stroke-width="2"/>
+  
+  <!-- Toldo -->
+  <path d="M320,250 L480,250 L460,220 L340,220 Z" fill="#FF6347"/>
+  <path d="M320,250 L340,220" stroke="#8B0000" stroke-width="2"/>
+  <path d="M480,250 L460,220" stroke="#8B0000" stroke-width="2"/>
+  <path d="M340,220 L460,220" stroke="#8B0000" stroke-width="2"/>
+  
+  <!-- Letreiro -->
+  <rect x="320" y="180" width="160" height="30" fill="#FFFFFF"/>
+  <text x="330" y="200" font-family="Arial" font-size="16" fill="#8B0000" font-weight="bold">SABOR EXPRESS</text>
+  
+  <!-- Elementos decorativos -->
+  <!-- Plantas -->
+  <circle cx="210" y="350" r="15" fill="#228B22"/>
+  <circle cx="590" y="350" r="15" fill="#228B22"/>
+  
+  <!-- Mesas e cadeiras externas -->
+  <circle cx="150" y="380" r="20" fill="#A52A2A"/>
+  <circle cx="650" y="380" r="20" fill="#A52A2A"/>
+  <rect x="130" y="400" width="40" height="5" fill="#8B4513"/>
+  <rect x="630" y="400" width="40" height="5" fill="#8B4513"/>
+  
+  <!-- Pessoas simplificadas -->
+  <circle cx="150" y="420" r="10" fill="#FFA07A"/>
+  <rect x="145" y="430" width="10" height="20" fill="#1E90FF"/>
+  <circle cx="650" y="420" r="10" fill="#FFA07A"/>
+  <rect x="645" y="430" width="10" height="20" fill="#FF69B4"/>
+  
+  <!-- Sol -->
+  <circle cx="700" y="80" r="30" fill="#FFD700"/>
+  
+  <!-- Nuvens -->
+  <circle cx="100" y="80" r="20" fill="#FFFFFF"/>
+  <circle cx="120" y="70" r="25" fill="#FFFFFF"/>
+  <circle cx="140" y="80" r="20" fill="#FFFFFF"/>
+  
+  <circle cx="500" y="60" r="15" fill="#FFFFFF"/>
+  <circle cx="520" y="50" r="20" fill="#FFFFFF"/>
+  <circle cx="540" y="60" r="15" fill="#FFFFFF"/>
+  
+  <!-- Elementos de rua -->
+  <path d="M50,375 L150,375" stroke="#FFFFFF" stroke-dasharray="10,10" stroke-width="2"/>
+  <path d="M650,375 L750,375" stroke="#FFFFFF" stroke-dasharray="10,10" stroke-width="2"/>
+  
+  <!-- Carro simplificado -->
+  <rect x="50" y="330" width="80" height="20" fill="#FF0000"/>
+  <rect x="60" y="310" width="60" height="20" fill="#FF0000"/>
+  <circle cx="70" y="350" r="10" fill="#000000"/>
+  <circle cx="110" y="350" r="10" fill="#000000"/>
+</svg>

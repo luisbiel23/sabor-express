@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="400" viewBox="0 0 400 400">
+  <defs>
+    <linearGradient id="juiceGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#ff9800" />
+      <stop offset="100%" style="stop-color:#f57c00" />
+    </linearGradient>
+    <linearGradient id="glassGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#ffffff" stop-opacity="0.7" />
+      <stop offset="100%" style="stop-color:#ffffff" stop-opacity="0.1" />
+    </linearGradient>
+    <linearGradient id="strawGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#ff5252" />
+      <stop offset="100%" style="stop-color:#d50000" />
+    </linearGradient>
+    <linearGradient id="iceCubeGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#ffffff" stop-opacity="0.9" />
+      <stop offset="100%" style="stop-color:#e3f2fd" stop-opacity="0.6" />
+    </linearGradient>
+    <filter id="blur" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur in="SourceGraphic" stdDeviation="2" />
+    </filter>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="400" height="400" fill="#ffffff" />
+  
+  <!-- Table Surface -->
+  <rect x="50" y="300" width="300" height="50" fill="#f5f5f5" />
+  
+  <!-- Glass Shadow -->
+  <ellipse cx="200" cy="300" rx="60" ry="10" fill="#000000" opacity="0.2" />
+  
+  <!-- Glass -->
+  <path d="M140,100 L160,280 C160,290 180,300 200,300 C220,300 240,290 240,280 L260,100 C260,100 220,90 200,90 C180,90 140,100 140,100 Z" fill="#e3f2fd" opacity="0.4" />
+  
+  <!-- Juice -->
+  <path d="M145,110 L163,275 C163,285 180,295 200,295 C220,295 237,285 237,275 L255,110 C255,110 220,100 200,100 C180,100 145,110 145,110 Z" fill="url(#juiceGradient)" />
+  
+  <!-- Glass Rim -->
+  <path d="M140,100 C140,100 180,90 200,90 C220,90 260,100 260,100" fill="none" stroke="#e3f2fd" stroke-width="3" opacity="0.7" />
+  
+  <!-- Glass Reflection -->
+  <path d="M150,120 C150,120 160,150 160,200 C160,250 150,270 150,270" stroke="url(#glassGradient)" stroke-width="10" fill="none" opacity="0.6" />
+  
+  <!-- Straw -->
+  <path d="M230,80 L220,180 C220,180 215,190 210,190 C205,190 200,180 200,180 L190,80" stroke="url(#strawGradient)" stroke-width="6" fill="none" stroke-linecap="round" />
+  
+  <!-- Straw Top Opening -->
+  <ellipse cx="210" cy="80" rx="20" ry="5" fill="url(#strawGradient)" />
+  
+  <!-- Ice Cubes -->
+  <g>
+    <!-- Ice Cube 1 -->
+    <rect x="180" y="130" width="25" height="25" rx="5" transform="rotate(15, 180, 130)" fill="url(#iceCubeGradient)" opacity="0.7" />
+    <rect x="182" y="132" width="21" height="21" rx="4" transform="rotate(15, 182, 132)" fill="#ffffff" opacity="0.3" />
+    
+    <!-- Ice Cube 2 -->
+    <rect x="210" y="160" width="20" height="20" rx="4" transform="rotate(-10, 210, 160)" fill="url(#iceCubeGradient)" opacity="0.7" />
+    <rect x="212" y="162" width="16" height="16" rx="3" transform="rotate(-10, 212, 162)" fill="#ffffff" opacity="0.3" />
+    
+    <!-- Ice Cube 3 -->
+    <rect x="175" y="190" width="22" height="22" rx="4" transform="rotate(5, 175, 190)" fill="url(#iceCubeGradient)" opacity="0.7" />
+    <rect x="177" y="192" width="18" height="18" rx="3" transform="rotate(5, 177, 192)" fill="#ffffff" opacity="0.3" />
+  </g>
+  
+  <!-- Orange Slice -->
+  <g transform="translate(220, 110) rotate(30)">
+    <path d="M0,0 C10,-15 30,-15 40,0 C30,15 10,15 0,0 Z" fill="#ff9800" />
+    <path d="M0,0 C10,-15 30,-15 40,0 C30,15 10,15 0,0 Z" fill="none" stroke="#ffffff" stroke-width="1" />
+    <path d="M20,-10 L20,10" fill="none" stroke="#ffffff" stroke-width="1" />
+    <path d="M10,-8 L10,8" fill="none" stroke="#ffffff" stroke-width="1" />
+    <path d="M30,-8 L30,8" fill="none" stroke="#ffffff" stroke-width="1" />
+  </g>
+  
+  <!-- Bubbles -->
+  <g fill="#ffffff" opacity="0.8">
+    <circle cx="190" cy="140" r="2" />
+    <circle cx="210" cy="150" r="1.5" />
+    <circle cx="180" cy="170" r="3" />
+    <circle cx="200" cy="190" r="2" />
+    <circle cx="220" cy="210" r="1" />
+    <circle cx="190" cy="230" r="2.5" />
+    <circle cx="210" cy="250" r="1.5" />
+    <circle cx="180" cy="270" r="1" />
+  </g>
+  
+  <!-- Condensation Drops -->
+  <g fill="#ffffff" opacity="0.9">
+    <circle cx="165" cy="150" r="2" filter="url(#blur)" />
+    <circle cx="160" cy="180" r="3" filter="url(#blur)" />
+    <circle cx="170" cy="210" r="1.5" filter="url(#blur)" />
+    <circle cx="165" cy="240" r="2.5" filter="url(#blur)" />
+    
+    <circle cx="235" cy="160" r="2" filter="url(#blur)" />
+    <circle cx="240" cy="190" r="1.5" filter="url(#blur)" />
+    <circle cx="230" cy="220" r="3" filter="url(#blur)" />
+    <circle cx="235" cy="250" r="2" filter="url(#blur)" />
+    
+    <path d="M165,175 L160,180" stroke="#ffffff" stroke-width="1" opacity="0.9" filter="url(#blur)" />
+    <path d="M235,185 L240,190" stroke="#ffffff" stroke-width="1" opacity="0.9" filter="url(#blur)" />
+    <path d="M165,215 L160,220" stroke="#ffffff" stroke-width="1" opacity="0.9" filter="url(#blur)" />
+    <path d="M235,225 L240,230" stroke="#ffffff" stroke-width="1" opacity="0.9" filter="url(#blur)" />
+  </g>
+  
+  <!-- Mint Leaves -->
+  <g transform="translate(180, 100) rotate(-10)">
+    <path d="M0,0 C5,-10 15,-10 20,0 C15,5 5,5 0,0 Z" fill="#4caf50" />
+    <path d="M0,0 C5,-10 15,-10 20,0" fill="none" stroke="#388e3c" stroke-width="1" />
+  </g>
+  <g transform="translate(190, 95) rotate(10)">
+    <path d="M0,0 C5,-8 12,-8 17,0 C12,4 5,4 0,0 Z" fill="#4caf50" />
+    <path d="M0,0 C5,-8 12,-8 17,0" fill="none" stroke="#388e3c" stroke-width="1" />
+  </g>
+</svg>

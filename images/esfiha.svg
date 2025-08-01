@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="400" viewBox="0 0 400 400">
+  <defs>
+    <linearGradient id="doughGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#f0d6a3" />
+      <stop offset="100%" style="stop-color:#d9b66c" />
+    </linearGradient>
+    <linearGradient id="cheeseGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#ffd966" />
+      <stop offset="100%" style="stop-color:#e6b800" />
+    </linearGradient>
+    <radialGradient id="edgeGradient" cx="50%" cy="50%" r="50%" fx="50%" fy="50%">
+      <stop offset="0%" style="stop-color:#d9b66c" />
+      <stop offset="100%" style="stop-color:#c19a4f" />
+    </radialGradient>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="400" height="400" fill="#ffffff" />
+  
+  <!-- Plate -->
+  <ellipse cx="200" cy="300" rx="150" ry="40" fill="#f5f5f5" />
+  <ellipse cx="200" cy="300" rx="140" ry="35" fill="#ffffff" stroke="#eeeeee" stroke-width="1" />
+  
+  <!-- Esfiha Base Shadow -->
+  <circle cx="200" cy="200" r="105" fill="#000000" opacity="0.1" />
+  
+  <!-- Esfiha Base (Dough) -->
+  <circle cx="200" cy="200" r="100" fill="url(#doughGradient)" />
+  
+  <!-- Esfiha Edge -->
+  <circle cx="200" cy="200" r="100" fill="none" stroke="url(#edgeGradient)" stroke-width="15" />
+  
+  <!-- Esfiha Cheese Filling -->
+  <circle cx="200" cy="200" r="75" fill="url(#cheeseGradient)" />
+  
+  <!-- Cheese Texture -->
+  <g fill="#e6b800" opacity="0.7">
+    <circle cx="180" cy="180" r="5" />
+    <circle cx="220" cy="190" r="6" />
+    <circle cx="190" cy="220" r="7" />
+    <circle cx="230" cy="220" r="4" />
+    <circle cx="170" cy="210" r="5" />
+    <circle cx="200" cy="170" r="6" />
+  </g>
+  
+  <!-- Oregano Sprinkles -->
+  <g fill="#2e7d32" opacity="0.8">
+    <circle cx="185" cy="175" r="1" />
+    <circle cx="195" cy="165" r="1" />
+    <circle cx="215" cy="175" r="1" />
+    <circle cx="225" cy="185" r="1" />
+    <circle cx="235" cy="195" r="1" />
+    <circle cx="225" cy="215" r="1" />
+    <circle cx="215" cy="225" r="1" />
+    <circle cx="195" cy="235" r="1" />
+    <circle cx="175" cy="225" r="1" />
+    <circle cx="165" cy="205" r="1" />
+    <circle cx="175" cy="185" r="1" />
+    <circle cx="205" cy="195" r="1" />
+    <circle cx="195" cy="205" r="1" />
+    <circle cx="185" cy="195" r="1" />
+    <circle cx="205" cy="175" r="1" />
+    <circle cx="215" cy="195" r="1" />
+    <circle cx="195" cy="215" r="1" />
+    <circle cx="175" cy="205" r="1" />
+  </g>
+  
+  <!-- Melted Cheese Strands -->
+  <g fill="none" stroke="#ffd966" stroke-width="2" stroke-linecap="round">
+    <path d="M190,170 C185,165 180,160 175,165" />
+    <path d="M210,170 C215,165 220,160 225,165" />
+    <path d="M230,190 C235,185 240,180 245,185" />
+    <path d="M230,210 C235,215 240,220 245,215" />
+    <path d="M210,230 C215,235 220,240 225,235" />
+    <path d="M190,230 C185,235 180,240 175,235" />
+    <path d="M170,210 C165,215 160,220 155,215" />
+    <path d="M170,190 C165,185 160,180 155,185" />
+  </g>
+  
+  <!-- Dough Texture -->
+  <g fill="none" stroke="#c19a4f" stroke-width="1" opacity="0.5">
+    <path d="M140,170 L150,180" />
+    <path d="M150,150 L160,160" />
+    <path d="M170,140 L180,150" />
+    <path d="M200,135 L200,145" />
+    <path d="M230,140 L220,150" />
+    <path d="M250,150 L240,160" />
+    <path d="M260,170 L250,180" />
+    <path d="M265,200 L255,200" />
+    <path d="M260,230 L250,220" />
+    <path d="M250,250 L240,240" />
+    <path d="M230,260 L220,250" />
+    <path d="M200,265 L200,255" />
+    <path d="M170,260 L180,250" />
+    <path d="M150,250 L160,240" />
+    <path d="M140,230 L150,220" />
+    <path d="M135,200 L145,200" />
+  </g>
+  
+  <!-- Garnish -->
+  <g fill="#4caf50" opacity="0.8">
+    <path d="M120,260 C125,255 135,258 130,265 C125,270 115,265 120,260 Z" />
+    <path d="M280,260 C275,255 265,258 270,265 C275,270 285,265 280,260 Z" />
+  </g>
+  
+  <!-- Plate Shadow -->
+  <ellipse cx="200" cy="300" rx="150" ry="40" fill="#000000" opacity="0.05" />
+</svg>

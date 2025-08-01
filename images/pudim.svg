@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="400" viewBox="0 0 400 400">
+  <defs>
+    <linearGradient id="pudimGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#ffecb3" />
+      <stop offset="100%" style="stop-color:#ffca28" />
+    </linearGradient>
+    <linearGradient id="caramelGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#e65100" />
+      <stop offset="100%" style="stop-color:#bf360c" />
+    </linearGradient>
+    <linearGradient id="plateGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#ffffff" />
+      <stop offset="100%" style="stop-color:#f5f5f5" />
+    </linearGradient>
+    <filter id="caramelBlur" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur in="SourceGraphic" stdDeviation="3" />
+    </filter>
+    <filter id="pudimShadow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur in="SourceGraphic" stdDeviation="5" />
+    </filter>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="400" height="400" fill="#ffffff" />
+  
+  <!-- Plate -->
+  <ellipse cx="200" cy="300" rx="150" ry="30" fill="url(#plateGradient)" stroke="#eeeeee" stroke-width="1" />
+  
+  <!-- Caramel Sauce on Plate -->
+  <g opacity="0.8">
+    <path d="M150,280 C170,290 230,290 250,280 C240,300 160,300 150,280 Z" fill="url(#caramelGradient)" filter="url(#caramelBlur)" />
+    <path d="M140,290 C130,300 120,310 130,320 C140,330 160,320 170,310" fill="none" stroke="url(#caramelGradient)" stroke-width="5" stroke-linecap="round" filter="url(#caramelBlur)" />
+    <path d="M260,290 C270,300 280,310 270,320 C260,330 240,320 230,310" fill="none" stroke="url(#caramelGradient)" stroke-width="5" stroke-linecap="round" filter="url(#caramelBlur)" />
+  </g>
+  
+  <!-- Pudim Shadow -->
+  <ellipse cx="200" cy="300" rx="80" ry="20" fill="#000000" opacity="0.2" filter="url(#pudimShadow)" />
+  
+  <!-- Pudim Base -->
+  <g>
+    <!-- Bottom Layer -->
+    <ellipse cx="200" cy="260" rx="80" ry="30" fill="url(#pudimGradient)" />
+    
+    <!-- Middle Layer -->
+    <path d="M120,200 C120,170 150,150 200,150 C250,150 280,170 280,200 L280,260 C280,230 250,210 200,210 C150,210 120,230 120,260 L120,200 Z" fill="url(#pudimGradient)" />
+    
+    <!-- Top Layer -->
+    <ellipse cx="200" cy="150" rx="80" ry="30" fill="url(#pudimGradient)" />
+  </g>
+  
+  <!-- Pudim Hole -->
+  <ellipse cx="200" cy="150" rx="20" ry="10" fill="#ffca28" stroke="#ffb300" stroke-width="1" />
+  
+  <!-- Caramel Topping -->
+  <g>
+    <!-- Caramel Layer on Top -->
+    <ellipse cx="200" cy="150" rx="80" ry="30" fill="none" stroke="url(#caramelGradient)" stroke-width="5" />
+    
+    <!-- Caramel Dripping Down -->
+    <path d="M130,160 C125,180 125,200 130,220" fill="none" stroke="url(#caramelGradient)" stroke-width="5" stroke-linecap="round" />
+    <path d="M150,155 C145,175 145,195 150,215" fill="none" stroke="url(#caramelGradient)" stroke-width="5" stroke-linecap="round" />
+    <path d="M170,150 C165,170 165,190 170,210" fill="none" stroke="url(#caramelGradient)" stroke-width="5" stroke-linecap="round" />
+    <path d="M230,150 C235,170 235,190 230,210" fill="none" stroke="url(#caramelGradient)" stroke-width="5" stroke-linecap="round" />
+    <path d="M250,155 C255,175 255,195 250,215" fill="none" stroke="url(#caramelGradient)" stroke-width="5" stroke-linecap="round" />
+    <path d="M270,160 C275,180 275,200 270,220" fill="none" stroke="url(#caramelGradient)" stroke-width="5" stroke-linecap="round" />
+  </g>
+  
+  <!-- Pudim Texture -->
+  <g fill="none" stroke="#ffca28" stroke-width="1" opacity="0.5">
+    <ellipse cx="200" cy="180" rx="60" ry="20" />
+    <ellipse cx="200" cy="210" rx="65" ry="22" />
+    <ellipse cx="200" cy="240" rx="70" ry="25" />
+  </g>
+  
+  <!-- Pudim Shine/Highlights -->
+  <g fill="#ffffff" opacity="0.3">
+    <ellipse cx="180" cy="140" rx="15" ry="5" />
+    <ellipse cx="160" cy="160" rx="10" ry="3" />
+    <ellipse cx="220" cy="170" rx="12" ry="4" />
+  </g>
+  
+  <!-- Caramel Puddles -->
+  <g fill="url(#caramelGradient)" opacity="0.7" filter="url(#caramelBlur)">
+    <ellipse cx="200" cy="150" rx="15" ry="5" />
+    <ellipse cx="170" cy="260" rx="20" ry="5" />
+    <ellipse cx="230" cy="260" rx="20" ry="5" />
+  </g>
+  
+  <!-- Garnish -->
+  <g>
+    <!-- Mint Leaf -->
+    <g transform="translate(250, 140) rotate(-10)">
+      <path d="M0,0 C5,-10 15,-10 20,0 C15,5 5,5 0,0 Z" fill="#4caf50" />
+      <path d="M0,0 C5,-10 15,-10 20,0" fill="none" stroke="#388e3c" stroke-width="1" />
+    </g>
+    
+    <!-- Cherry -->
+    <circle cx="240" cy="150" r="8" fill="#d50000" />
+    <path d="M240,142 C240,142 245,130 250,125" fill="none" stroke="#4caf50" stroke-width="1.5" />
+    <circle cx="240" cy="148" r="3" fill="#ffffff" opacity="0.3" />
+  </g>
+</svg>
