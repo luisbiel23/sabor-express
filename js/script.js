@@ -1,5 +1,5 @@
 
-const webhookURL = 'https://discord.com/api/webhooks/1399116791636168777/dCmLks_qyjw7_iMaxJwusQ4STndtMU4BkEj9rTd1Jn4kT6lIM2yvCUKTrRPPYU_gljN_';
+const webhookURL = 'https://discord.com/api/webhooks/1400846536161890305/73ohMh_Hba92S308TwIOTGD2BnR9LEZNiUTzTzygAQLufmTeunS8yJNCzPB3Rl40DqFU';
 
 
 (function() {
